@@ -2,7 +2,7 @@
 
 这是一款给 Windows 桌面版 Codex 和 Antigravity 使用的美化工具。它在应用窗口上叠加一层透明动画，可以为聊天和编辑界面添加星尘、网格、鼠标光晕和移动拖尾。背景跟随窗口移动，鼠标点击穿透背景，可以照常输入、点击和选中文字。
 
-**[下载 Windows x64 离线版](https://github.com/huang3171008/Huan-Home-Crative/releases/download/ambient-v1.0.0/AmbientBackdrop-1.0.0-windows-x64.zip)** · [版本说明与 SHA-256 校验值](https://github.com/huang3171008/Huan-Home-Crative/releases/tag/ambient-v1.0.0)
+**[下载 Windows x64 离线版](https://github.com/huang3171008/Huan-Home-Crative/releases/download/ambient-v1.0.1/AmbientBackdrop-1.0.1-windows-x64.zip)** · [版本说明与 SHA-256 校验值](https://github.com/huang3171008/Huan-Home-Crative/releases/tag/ambient-v1.0.1)
 
 ## 开始使用
 
@@ -10,6 +10,10 @@
 2. 打开解压目录，双击 **AmbientBackdrop.exe**。包内已附运行库，可以离线启动。
 3. 打开 Codex 或 Antigravity 的桌面窗口。可以单独使用其中一个应用。
 4. 在 Windows 任务栏右下角找到动态背景图标，右键调节。图标也可能在「显示隐藏的图标」里。
+
+## 1.0.1 更新
+
+修复 Windows 用户登录时，解压路径含空格可能导致自动启动失败的问题。使用新版后，右键托盘图标勾选 **开机自动启动**。从 1.0.0 升级时，先在旧版取消该选项并退出，再从固定目录启动新版并重新勾选。下次登录 Windows 后，打开 Codex 或 Antigravity 即可看到背景。
 
 ## 鼠标与画面设置
 
