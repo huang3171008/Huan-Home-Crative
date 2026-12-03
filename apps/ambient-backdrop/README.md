@@ -2,7 +2,7 @@
 
 这是一款给 Windows 桌面版 Codex 和 Antigravity 使用的美化工具。它在应用窗口上叠加一层透明动画，可以为聊天和编辑界面添加星尘、网格、鼠标光晕和移动拖尾。背景跟随窗口移动，鼠标点击穿透背景，可以照常输入、点击和选中文字。
 
-**[下载 Windows x64 离线版](https://github.com/huang3171008/Huan-Home-Crative/releases/download/ambient-v1.0.1/AmbientBackdrop-1.0.1-windows-x64.zip)** · [版本说明与 SHA-256 校验值](https://github.com/huang3171008/Huan-Home-Crative/releases/tag/ambient-v1.0.1)
+**[下载 Windows x64 离线版](https://github.com/huang3171008/Huan-Home-Crative/releases/download/ambient-v1.0.2/AmbientBackdrop-1.0.2-windows-x64.zip)** · [版本说明与 SHA-256 校验值](https://github.com/huang3171008/Huan-Home-Crative/releases/tag/ambient-v1.0.2)
 
 ## 开始使用
 
@@ -10,6 +10,14 @@
 2. 打开解压目录，双击 **AmbientBackdrop.exe**。包内已附运行库，可以离线启动。
 3. 打开 Codex 或 Antigravity 的桌面窗口。可以单独使用其中一个应用。
 4. 在 Windows 任务栏右下角找到动态背景图标，右键调节。图标也可能在「显示隐藏的图标」里。
+
+## 1.0.2 更新
+
+- 两个工作窗口部分重叠时，拖动一个窗口，另一个窗口露出的区域也能继续播放动画。右键菜单弹出时，背景继续跟随所属工作窗口。
+- 拖动时自动把目标帧率降一档，松手恢复。165 档拖动目标为 144 FPS，144 档为 120 FPS。实际帧率受屏幕刷新率和系统负载影响。
+- 定格时暂停动画回调。自动扩散双环按同一时钟推进，并复用色板和网格数据，减少重复计算与分配。
+
+升级时先从托盘退出旧版，再完整解压新版。如果更换了安装目录并启用了登录自启动，请先在旧目录关闭该选项，再从新目录运行并重新勾选。
 
 ## 1.0.1 更新
 
